@@ -1,6 +1,7 @@
 **Configuration Parameters**
 
-Here's a breakdown of the key parameters being set:
+It is important to understand the various configuration parameters that effect the final result before moving on to details for each stage of mesh generation. This page provides functional descriptions of all configuration parameters used by the NavMeshGenerator classes, how they impact the final result, and how they impact each other.
+
 
 1. **Cell Size and Height:**
    - `setCellSize`: Determines the size of the grid cells used to sample the environment.
